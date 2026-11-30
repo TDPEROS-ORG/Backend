@@ -60,3 +60,9 @@ and operational reliability.
 The backend uses Docker to provide a consistent
 runtime environment and support API deployment
 on the Railway platform.
+
+## API Testing
+
+API tests focus on authentication, access control,
+and household data isolation to ensure that users
+can only access authorized resources.
