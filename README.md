@@ -42,3 +42,9 @@ Esta entrega no acredita un despliegue en Railway ni una prueba con dispositivos
 The API provides household energy history with
 daily, weekly, and monthly filtering for telemetry
 analysis and energy consumption monitoring.
+
+## Incident Management
+
+The incident management module supports incident
+tracking, status updates, and operational follow-up
+for household energy systems.
