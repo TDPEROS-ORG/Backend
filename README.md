@@ -54,3 +54,9 @@ for household energy systems.
 Health checks monitor database connectivity and
 AI model readiness to support API availability
 and operational reliability.
+
+## Docker Deployment
+
+The backend uses Docker to provide a consistent
+runtime environment and support API deployment
+on the Railway platform.
