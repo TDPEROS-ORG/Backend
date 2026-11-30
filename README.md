@@ -48,3 +48,9 @@ analysis and energy consumption monitoring.
 The incident management module supports incident
 tracking, status updates, and operational follow-up
 for household energy systems.
+
+## Health Checks
+
+Health checks monitor database connectivity and
+AI model readiness to support API availability
+and operational reliability.
