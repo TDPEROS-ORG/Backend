@@ -36,3 +36,9 @@ Para repetirlas localmente sigue la seccion 6 de [DEPLOY_RAILWAY.md](DEPLOY_RAIL
 No se incluyen `.env`, claves de dispositivos, datos privados, entornos locales ni datasets. Configura los secretos exclusivamente en Railway. El usuario operador se crea por CLI con contrasena oculta.
 
 Esta entrega no acredita un despliegue en Railway ni una prueba con dispositivos reales. Revisa presupuesto, backups/restauracion, HTTPS y monitorizacion antes de introducir datos reales.
+
+## Energy History
+
+The API provides household energy history with
+daily, weekly, and monthly filtering for telemetry
+analysis and energy consumption monitoring.
